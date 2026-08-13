@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "u1786598806006",
+      "name": "dan",
+      "email": "danjas@gmail.com",
+      "passwordHash": "$2a$10$ufs2MCbpT1C7SG12QcFraeON1m7QegdDDWprp8MfRxYIDD0qzUGti",
+      "role": "admin"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Wireless Headphones",
+      "description": "Comfortable over-ear headphones with clear sound.",
+      "category": "Electronics",
+      "price": 79.99,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700"
+    },
+    {
+      "id": "p2",
+      "name": "Smart Watch",
+      "description": "Fitness tracking and notifications.",
+      "category": "Electronics",
+      "price": 129.99,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"
+    },
+    {
+      "id": "p3",
+      "name": "Everyday Backpack",
+      "description": "Minimal water-resistant daily backpack.",
+      "category": "Accessories",
+      "price": 54.99,
+      "stock": 32,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700"
+    },
+    {
+      "id": "p4",
+      "name": "Running Shoes",
+      "description": "Lightweight everyday training shoes.",
+      "category": "Footwear",
+      "price": 94.99,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700"
+    },
+    {
+      "id": "p5",
+      "name": "Ceramic Mug",
+      "description": "350ml ceramic mug for coffee and tea.",
+      "category": "Home",
+      "price": 16.99,
+      "stock": 50,
+      "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=700"
+    },
+    {
+      "id": "p6",
+      "name": "Desk Lamp",
+      "description": "Warm LED lamp with modern design.",
+      "category": "Home",
+      "price": 39.99,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=700"
+    }
+  ],
+  "orders": []
+}
